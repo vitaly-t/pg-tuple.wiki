@@ -2,7 +2,9 @@
 
 * Arrays are wrapped into `{}`, which needs to be amended.
 * Must support valid empty arrays of tuples
-* Single method must return an object when a callback is provided
+
+At the moment splitting tuples is incorrect, as it doesn't consider "" that wrap all tuples.
+
 
 
 
